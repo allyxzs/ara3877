@@ -1,0 +1,10 @@
+name: ara3877
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Game Skills Trainer — hands-on accessible games trainer with progressive exercises and immediate feedback (ARA 3877, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3877:
+    main: src/main.cr
