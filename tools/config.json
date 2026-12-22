@@ -1,0 +1,33 @@
+{
+ "n": 3877,
+ "name": "Game Skills Trainer",
+ "function": "hands-on accessible games trainer with progressive exercises and immediate feedback",
+ "palette": "#fca5a5",
+ "layout": "ledger",
+ "port": 38770,
+ "defaults": [
+  5.0,
+  30.0,
+  8.0,
+  70.0
+ ],
+ "result": [
+  150.0,
+  40.0,
+  28.0,
+  20.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Practice minutes per week",
+  "Exercises per week",
+  "Successful exercises per week",
+  "Sessions in 4 weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 16 #fca5a582 16 90 38 90 62 L98 84 H22 L30 62 #fca5a530 38 38 16 60 16Z\" fill=\"#fca5a5\"/><circle cx=\"60\" cy=\"98\" r=\"9\" fill=\"#fca5a5\"/></svg>"
+}
